@@ -7,3 +7,10 @@ build/
 .venv/
 # internal launch kit (drafts, test plan, notes); never published
 launch/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
